@@ -25,7 +25,7 @@ To get started with ReadRadar, follow these steps:
 
 ## Contributing
 Contributions to ReadRadar are welcome! If you'd like to contribute to the project, please follow these guidelines:
-
+All the code is the master repository
 Fork the repository and create a new branch for your feature or bug fix.
 Make your changes and ensure that the code passes all tests.
 Submit a pull request with a clear description of your changes.
