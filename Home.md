@@ -25,8 +25,8 @@ http://localhost:8100/romance
 ### To get started with ReadRadar, follow these steps:
 
 * Clone the repository to your local machine.
-If package.json is not present cd .. from the app and run this command: npm ini -y this will initialise a new Node.js project
-Then go back into the app(cd ReadRadar) and run npm install
+* If package.json is not present cd .. from the app and run this command: npm ini -y this will initialise a new Node.js project
+* Locate back into the app(cd ReadRadar) and run npm install
 * Ionic Build
 * Ionic Serve: Run the app locally using Ionic CLI.
 * Explore the app features and personalized book recommendations
