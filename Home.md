@@ -17,6 +17,11 @@ http://localhost:8100/romance
 ![nav](https://github.com/michaelangeloojeani/ReadRadar/assets/128701443/ae5a30dd-80fc-4339-9a84-c09ac006ae0b)
 
 ## Getting Started
+### Before proceeding ensure these dependancies are installed to your ionic app, enters the following into your command prompt:
+npm install -g @ionic/cli native-run cordova-res
+npm install -g @angular/cli
+npm init -y(in the folder where project is created only use if package.json is not present)
+
 To get started with ReadRadar, follow these steps:
 
 * Clone the repository to your local machine.
