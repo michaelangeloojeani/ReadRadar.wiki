@@ -18,9 +18,9 @@ http://localhost:8100/romance
 
 ## Getting Started
 ### Before proceeding ensure these dependancies are installed to your ionic app, enters the following into your command prompt:
-npm install -g @ionic/cli native-run cordova-res
-npm install -g @angular/cli
-npm init -y(in the folder where project is created only use if package.json is not present in the project directory/make sure you re-enter into your app directory)
+* npm install -g @ionic/cli native-run cordova-res
+* npm install -g @angular/cli
+* npm init -y(in the folder where project is created only use if package.json is not present in the project directory/make sure you re-enter into your app directory)
 
 ### To get started with ReadRadar, follow these steps:
 
