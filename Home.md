@@ -1,17 +1,18 @@
 # ReadRadar
 ## # Welcome to the ReadRadar GitHub wiki! This page serves as documentation for the ReadRadar Ionic app.
+http://localhost:8100/home
 
 ## About ReadRadar
 ReadRadar is a personalized book recommendation platform designed to help users discover their next favorite book. By providing tailored book recommendations based on genre preferences, ReadRadar simplifies the process of finding the perfect read.
-
+http://localhost:8100/about-us
 ## Features
 ### Personalized book recommendations based on user preferences
 ### Genres include Action, Fantasy, Romance, and Science Fiction
 ![genre](https://github.com/michaelangeloojeani/ReadRadar/assets/128701443/d67c649b-2fa6-459b-8308-da5c3c0ae088)
-
+http://localhost:8100/category
 ### Detailed book descriptions and author information
 ![bookpre](https://github.com/michaelangeloojeani/ReadRadar/assets/128701443/1f423a1f-4ef6-485e-bddf-53eab4f0936b)
-
+http://localhost:8100/romance
 ### And user-friendly interface for easy navigation
 ![nav](https://github.com/michaelangeloojeani/ReadRadar/assets/128701443/ae5a30dd-80fc-4339-9a84-c09ac006ae0b)
 
